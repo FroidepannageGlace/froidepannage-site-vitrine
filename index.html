@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Livraison de glaçons à Marseille et Bouches-du-Rhône. Glaçons, glace pilée, glace carbonique. Pros et particuliers. Cartons 12kg (6×2kg). Dépannage froid et climatisation.">
+  <meta name="keywords" content="livraison glaçons Marseille, achat glaçons Marseille, glace pilée Marseille, glace carbonique Marseille, vente glaçons 13, glaçons Bouches-du-Rhône, livraison glace Marseille, glaçons professionnels Marseille">
+  <meta name="author" content="Froidepannagebar">
+  <meta property="og:title" content="Livraison Glaçons Marseille — Froidepannagebar Glace">
+  <meta property="og:description" content="Glaçons, glace pilée et glace carbonique livrés rapidement à Marseille. Pros et particuliers, petite ou grande quantité.">
+  <meta property="og:type" content="website">
+  <title>Livraison Glaçons Marseille | Froidepannagebar "Glace"</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    :root{--sky:#7ec8e3;--blue:#1a7abf;--deep:#0d3d5e;--gold:#d4a843;--gold-light:#fef7e6;--white:#fff;--off:#f5fafd;--text:#0d2133;--muted:#6a8fa8;--radius:28px;}
+    html{scroll-behavior:smooth;}
+    body{font-family:'DM Sans',sans-serif;background:#fff;color:var(--text);overflow-x:hidden;}
+    .wrap{max-width:720px;margin:0 auto;}
+
+    .nav{position:sticky;top:12px;z-index:100;margin:12px 16px 0;background:rgba(255,255,255,.88);backdrop-filter:blur(20px);border:1px solid rgba(126,200,227,.3);border-radius:100px;padding:.7rem 1.2rem;display:flex;align-items:center;justify-content:space-between;}
+    .logo{font-family:'Syne',sans-serif;font-weight:800;font-size:.95rem;color:var(--deep);}
+    .logo span{color:var(--gold);}
+    .nav-pills{display:flex;gap:6px;}
+    .nav-pill{font-size:.72rem;font-weight:500;color:var(--muted);padding:.3rem .8rem;border-radius:100px;cursor:pointer;border:none;background:transparent;}
+    .nav-pill:hover{background:var(--off);color:var(--blue);}
+    .nav-cta{background:var(--deep);color:#fff;font-family:'DM Sans',sans-serif;font-weight:500;font-size:.78rem;padding:.45rem 1.1rem;border-radius:100px;border:none;cursor:pointer;}
+
+    .hero{padding:3.5rem 1.6rem 0;display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:center;}
+    .hero-bubble{display:inline-flex;align-items:center;gap:8px;background:var(--gold-light);border:1px solid rgba(212,168,67,.3);border-radius:100px;padding:.4rem 1rem;margin-bottom:1.2rem;font-size:.72rem;font-weight:500;color:var(--gold);}
+    .hero-bubble::before{content:'●';font-size:8px;animation:pulse 2s infinite;}
+    @keyframes pulse{0%,100%{opacity:1;}50%{opacity:.3;}}
+    .hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:2.2rem;line-height:1.1;letter-spacing:-1px;color:var(--deep);margin-bottom:.9rem;}
+    .hero-desc{font-size:.88rem;color:var(--muted);line-height:1.7;font-weight:300;margin-bottom:1.4rem;}
+    .hero-btns{display:flex;flex-direction:column;gap:8px;}
+    .btn-main{background:var(--deep);color:#fff;font-family:'DM Sans',sans-serif;font-weight:500;font-size:.85rem;padding:.75rem 1.4rem;border-radius:100px;border:none;cursor:pointer;box-shadow:0 8px 25px rgba(13,61,94,.25);text-align:center;display:block;}
+    .btn-ghost{background:transparent;color:var(--deep);font-family:'DM Sans',sans-serif;font-weight:500;font-size:.85rem;padding:.75rem 1.4rem;border-radius:100px;border:1.5px solid rgba(13,61,94,.15);cursor:pointer;text-align:center;}
+
+    @keyframes liquidFill{0%{transform:scaleY(0);transform-origin:bottom;}100%{transform:scaleY(1);transform-origin:bottom;}}
+    @keyframes dropIn{0%{opacity:0;transform:translateY(-28px) scale(.5);}70%{transform:translateY(4px) scale(1.06);}100%{opacity:1;transform:translateY(0) scale(1);}}
+    @keyframes bob{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+    @keyframes bobR{0%,100%{transform:translateY(0) rotate(12deg);}50%{transform:translateY(-6px) rotate(12deg);}}
+    @keyframes floatBubble{0%{opacity:.7;transform:translateY(0);}100%{opacity:0;transform:translateY(-35px);}}
+    @keyframes lemonSpin{0%,100%{transform:rotate(-15deg);}50%{transform:rotate(-4deg);}}
+    @keyframes starPop{0%,100%{transform:scale(1) rotate(0);}50%{transform:scale(1.35) rotate(20deg);}}
+    @keyframes straw{0%,100%{transform:rotate(-3deg);}50%{transform:rotate(3deg);}}
+    @keyframes waveTop{0%,100%{transform:translateY(0);}50%{transform:translateY(-4px);}}
+    @keyframes iceGlow{0%,100%{filter:drop-shadow(0 0 4px rgba(126,200,227,.35));}50%{filter:drop-shadow(0 0 14px rgba(126,200,227,.75));}}
+    @keyframes slide{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+
+    .pills-row{display:flex;gap:8px;padding:1.8rem 1.6rem 0;flex-wrap:wrap;justify-content:center;}
+    .pill{background:var(--off);border:1px solid rgba(126,200,227,.2);border-radius:100px;padding:.5rem 1rem;font-size:.78rem;font-weight:500;color:var(--deep);display:flex;align-items:center;gap:6px;}
+    .pill-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0;}
+    .pd-blue{background:var(--sky);}.pd-gold{background:var(--gold);}
+
+    .promo-band{margin:1.8rem 1.6rem 0;background:linear-gradient(135deg,var(--deep),#1a5a8a);border-radius:20px;padding:1.3rem 1.6rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+    .pb-text h3{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:#fff;margin-bottom:3px;}
+    .pb-text p{font-size:.78rem;color:rgba(255,255,255,.6);line-height:1.5;}
+    .pb-badge{background:var(--gold);color:#fff;font-family:'Syne',sans-serif;font-weight:700;font-size:.75rem;padding:.5rem 1rem;border-radius:100px;white-space:nowrap;cursor:pointer;border:none;}
+
+    .bento{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:2rem 1.6rem 0;}
+    .bento-card{border-radius:var(--radius);padding:1.5rem;position:relative;overflow:hidden;transition:transform .25s;}
+    .bento-card:hover{transform:translateY(-3px);}
+    .bc-ice{background:linear-gradient(135deg,#d6f0fb,#a8ddf5);grid-column:1/3;}
+    .bc-dep{background:var(--deep);}
+    .bc-part{background:var(--gold-light);border:1px solid rgba(212,168,67,.2);}
+    .bc-tag{display:inline-block;background:rgba(255,255,255,.4);border-radius:100px;padding:.25rem .7rem;font-size:.62rem;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--deep);margin-bottom:.7rem;}
+    .bc-dep .bc-tag{background:rgba(255,255,255,.1);color:rgba(255,255,255,.65);}
+    .bc-part .bc-tag{background:rgba(212,168,67,.15);color:var(--gold);}
+    .bc-title{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:var(--deep);margin-bottom:.35rem;}
+    .bc-dep .bc-title{color:#fff;}
+    .bc-text{font-size:.78rem;color:var(--muted);line-height:1.6;}
+    .bc-dep .bc-text{color:rgba(255,255,255,.55);}
+    .ice-prices{display:flex;gap:1.2rem;margin-top:.8rem;flex-wrap:wrap;}
+    .pi-val{font-family:'Syne',sans-serif;font-size:1.2rem;font-weight:800;color:var(--deep);}
+    .pi-val sub{font-size:.65rem;font-weight:400;color:var(--muted);}
+    .pi-name{font-size:.68rem;color:var(--blue);font-weight:600;}
+    .pi-sub{font-size:.62rem;color:var(--muted);}
+    .carton-info{display:inline-flex;align-items:center;gap:6px;background:rgba(13,61,94,.08);border-radius:100px;padding:.28rem .8rem;font-size:.68rem;font-weight:600;color:var(--deep);margin-top:.8rem;}
+    .qualite-band{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.5);border-radius:100px;padding:.4rem 1rem;margin-top:.7rem;flex-wrap:wrap;}
+    .qb-item{display:flex;align-items:center;gap:5px;font-size:.65rem;font-weight:600;color:var(--deep);}
+    .qb-sep{color:rgba(13,61,94,.2);}
+    .bc-orb{position:absolute;bottom:-30px;right:-30px;width:100px;height:100px;border-radius:50%;background:rgba(255,255,255,.2);}
+
+    .clients{padding:2.5rem 1.6rem 0;}
+    .eyebrow{font-size:.65rem;font-weight:600;color:var(--sky);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:.4rem;}
+    .sec-title{font-family:'Syne',sans-serif;font-size:1.4rem;font-weight:800;color:var(--text);margin-bottom:1.1rem;}
+    .clients-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+    .cc{background:var(--off);border-radius:18px;padding:1rem;text-align:center;border:1px solid rgba(126,200,227,.15);transition:transform .2s,box-shadow .2s;}
+    .cc:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(26,122,191,.1);}
+    .cc-icon{font-size:1.4rem;margin-bottom:.4rem;}
+    .cc-name{font-size:.75rem;font-weight:600;color:var(--deep);}
+    .cc-sub{font-size:.65rem;color:var(--muted);margin-top:1px;}
+
+    .partners{padding:2.5rem 1.6rem 0;}
+    .carousel-wrap{overflow:hidden;border-radius:16px;background:var(--off);border:1px solid rgba(126,200,227,.15);padding:1.2rem 0;}
+    .carousel-track{display:flex;gap:24px;align-items:center;width:max-content;animation:slide 18s linear infinite;}
+    .carousel-track:hover{animation-play-state:paused;}
+    .partner-item{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:90px;}
+    .partner-logo{width:64px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-weight:800;font-size:.7rem;color:#fff;box-shadow:0 4px 15px rgba(0,0,0,.12);}
+    .pl-metro{background:linear-gradient(135deg,#003087,#0050be);}
+    .pl-rossi{background:linear-gradient(135deg,#c0392b,#e74c3c);}
+    .pl-lj{background:linear-gradient(135deg,#1a7abf,#0d3d5e);}
+    .pl-dav{background:linear-gradient(135deg,#2c3e50,#4a6fa5);}
+    .pl-vival{background:linear-gradient(135deg,#27ae60,#2ecc71);}
+    .pl-spar{background:linear-gradient(135deg,#e74c3c,#c0392b);}
+    .partner-name{font-size:.65rem;font-weight:600;color:var(--muted);}
+
+    .histoire{margin:2.5rem 1.6rem 0;background:linear-gradient(135deg,var(--deep),#1a4a6e);border-radius:var(--radius);padding:2rem;position:relative;overflow:hidden;}
+    .histoire::before{content:'';position:absolute;top:-60px;right:-60px;width:200px;height:200px;border-radius:50%;background:rgba(126,200,227,.07);}
+    .histoire .eyebrow{color:var(--sky);}
+    .histoire .sec-title{color:#fff;font-size:1.2rem;margin-bottom:.7rem;}
+    .histoire p{font-size:.83rem;color:rgba(255,255,255,.65);line-height:1.8;margin-top:.8rem;}
+    .histoire p strong{color:rgba(255,255,255,.9);font-weight:500;}
+    .histoire-sig{margin-top:1.1rem;font-size:.75rem;font-weight:600;color:var(--sky);}
+    .histoire-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(212,168,67,.15);border:1px solid rgba(212,168,67,.3);border-radius:100px;padding:.3rem .8rem;font-size:.68rem;font-weight:600;color:var(--gold);margin-top:1rem;}
+
+    .commande{padding:2.5rem 1.6rem;}
+    .cmd-box{background:var(--off);border-radius:var(--radius);padding:2rem;border:1px solid rgba(126,200,227,.2);}
+    .cmd-box .sec-title{font-size:1.2rem;margin-bottom:.3rem;}
+    .cmd-sub{font-size:.8rem;color:var(--muted);margin-bottom:1.4rem;}
+    .field{margin-bottom:9px;}
+    .field input,.field select{width:100%;background:#fff;border:1.5px solid rgba(126,200,227,.3);border-radius:12px;padding:.7rem .95rem;font-family:'DM Sans',sans-serif;font-size:.85rem;color:var(--text);outline:none;transition:border-color .2s;}
+    .field input:focus,.field select:focus{border-color:var(--sky);}
+    .field-row{display:grid;grid-template-columns:1fr 1fr;gap:9px;}
+    .btn-send{width:100%;background:linear-gradient(135deg,var(--blue),var(--deep));color:#fff;font-family:'Syne',sans-serif;font-weight:700;font-size:.92rem;padding:.95rem;border-radius:100px;border:none;cursor:pointer;margin-top:.4rem;box-shadow:0 8px 25px rgba(26,122,191,.3);transition:transform .2s;}
+    .btn-send:hover{transform:translateY(-2px);}
+    .cmd-note{font-size:.68rem;color:var(--muted);text-align:center;margin-top:.4rem;}
+    .success{display:none;background:#e8f9f0;border:1px solid #7edba8;border-radius:12px;padding:.9rem;text-align:center;font-weight:600;color:#1a7a4a;font-size:.85rem;margin-top:.7rem;}
+
+    .urgence{margin:0 1.6rem 2.5rem;background:linear-gradient(135deg,var(--gold-light),#fff9ed);border:1.5px solid rgba(212,168,67,.3);border-radius:20px;padding:1.3rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+    .urg-left h4{font-family:'Syne',sans-serif;font-weight:700;font-size:.92rem;color:var(--text);}
+    .urg-left p{font-size:.72rem;color:var(--muted);margin-top:2px;}
+    .btn-urg{background:var(--gold);color:#fff;font-family:'DM Sans',sans-serif;font-weight:600;font-size:.8rem;padding:.6rem 1.3rem;border-radius:100px;border:none;cursor:pointer;box-shadow:0 4px 15px rgba(212,168,67,.3);text-decoration:none;display:inline-block;}
+
+    .footer{background:var(--deep);padding:2.5rem 1.6rem 1rem;}
+    .footer-top{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-bottom:1.5rem;}
+    .footer-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1rem;color:#fff;margin-bottom:.4rem;}
+    .footer-logo span{color:var(--gold);}
+    .footer-brand p{font-size:.75rem;color:rgba(255,255,255,.45);line-height:1.6;}
+    .footer-contact h4{font-family:'Syne',sans-serif;font-size:.72rem;font-weight:700;color:rgba(255,255,255,.4);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:.6rem;}
+    .footer-contact a{display:block;font-size:.8rem;font-weight:500;color:var(--sky);margin-bottom:.3rem;text-decoration:none;}
+    .footer-contact a:hover{color:#fff;}
+    .f-addr{font-size:.7rem;color:rgba(255,255,255,.3);margin-top:.4rem;}
+    .footer-divider{border:none;border-top:1px solid rgba(255,255,255,.07);margin:1rem 0;}
+    .cgv-btn{display:flex;align-items:center;justify-content:space-between;width:100%;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:.75rem 1rem;cursor:pointer;margin-bottom:.5rem;transition:background .2s;}
+    .cgv-btn:hover{background:rgba(255,255,255,.1);}
+    .cgv-btn-left{display:flex;align-items:center;gap:8px;font-family:'DM Sans',sans-serif;font-size:.8rem;font-weight:500;color:rgba(255,255,255,.7);}
+    .cgv-arrow{font-size:.7rem;color:rgba(255,255,255,.4);transition:transform .3s;}
+    .cgv-arrow.open{transform:rotate(180deg);}
+    .cgv-panel{display:none;border:1px solid rgba(255,255,255,.07);border-radius:12px;overflow:hidden;margin-bottom:.8rem;}
+    .cgv-panel.open{display:block;}
+    .cgv-art{padding:.7rem 1rem;border-bottom:1px solid rgba(255,255,255,.06);cursor:pointer;}
+    .cgv-art:last-child{border-bottom:none;}
+    .cgv-art-head{display:flex;align-items:center;justify-content:space-between;font-size:.75rem;font-weight:600;color:rgba(255,255,255,.6);}
+    .cgv-art-arrow{font-size:.65rem;color:rgba(255,255,255,.3);transition:transform .2s;}
+    .cgv-art-arrow.open{transform:rotate(180deg);}
+    .cgv-art-body{display:none;font-size:.72rem;color:rgba(255,255,255,.42);line-height:1.75;padding-top:.5rem;}
+    .cgv-art-body.open{display:block;}
+    .footer-copy{font-size:.65rem;color:rgba(255,255,255,.2);text-align:center;padding-top:1rem;}
+
+    /* ===== MOBILE RESPONSIVE ===== */
+    @media(max-width:480px){
+      .nav{margin:8px 10px 0;padding:.52rem .9rem;top:8px;}
+      .logo{font-size:.76rem;}
+      .nav-pills{display:none;}
+      .nav-cta{font-size:.68rem;padding:.36rem .8rem;}
+
+      .hero{padding:1.6rem .95rem 0;gap:.5rem;}
+      .hero-bubble{font-size:.6rem;padding:.28rem .7rem;margin-bottom:.75rem;}
+      .hero h1{font-size:1.38rem;margin-bottom:.55rem;}
+      .hero-desc{font-size:.72rem;margin-bottom:.9rem;line-height:1.55;}
+      .btn-main,.btn-ghost{font-size:.72rem;padding:.58rem .9rem;}
+      .hero>div:last-child svg{width:82px;height:106px;}
+
+      .pills-row{padding:.9rem .95rem 0;gap:5px;}
+      .pill{font-size:.6rem;padding:.3rem .65rem;}
+      .pill-dot{width:5px;height:5px;}
+
+      .promo-band{margin:.9rem .95rem 0;padding:.9rem 1rem;border-radius:14px;flex-direction:column;gap:.5rem;}
+      .pb-text h3{font-size:.78rem;}
+      .pb-text p{font-size:.62rem;}
+      .pb-badge{font-size:.65rem;padding:.35rem .8rem;}
+
+      .bento{padding:.9rem .95rem 0;gap:7px;}
+      .bento-card{padding:1rem;border-radius:16px;}
+      .bc-ice{padding:1.1rem;}
+      .bc-tag{font-size:.52rem;padding:.18rem .5rem;margin-bottom:.45rem;}
+      .bc-title{font-size:.82rem;margin-bottom:.28rem;}
+      .bc-text{font-size:.67rem;}
+      .ice-prices{gap:.75rem;margin-top:.55rem;}
+      .pi-val{font-size:.95rem;}
+      .pi-name{font-size:.57rem;}
+      .pi-sub{font-size:.52rem;}
+      .carton-info{font-size:.57rem;padding:.2rem .6rem;margin-top:.55rem;}
+      .qualite-band{padding:.28rem .65rem;gap:4px;margin-top:.45rem;}
+      .qb-item{font-size:.55rem;}
+
+      .clients{padding:1.4rem .95rem 0;}
+      .eyebrow{font-size:.55rem;}
+      .sec-title{font-size:1.05rem;margin-bottom:.75rem;}
+      .clients-grid{gap:5px;}
+      .cc{padding:.65rem .35rem;border-radius:12px;}
+      .cc-icon{font-size:1rem;margin-bottom:.2rem;}
+      .cc-name{font-size:.6rem;}
+      .cc-sub{font-size:.52rem;}
+
+      .partners{padding:1.4rem .95rem 0;}
+      .carousel-wrap{padding:.8rem 0;}
+      .partner-item{min-width:66px;}
+      .partner-logo{width:46px;height:30px;border-radius:7px;font-size:.57rem;}
+      .partner-name{font-size:.52rem;}
+
+      .histoire{margin:1.4rem .95rem 0;padding:1.2rem;border-radius:18px;}
+      .histoire .sec-title{font-size:.9rem;}
+      .histoire p{font-size:.7rem;line-height:1.65;}
+      .histoire-badge{font-size:.57rem;padding:.2rem .6rem;}
+      .histoire-sig{font-size:.6rem;}
+
+      .commande{padding:1.4rem .95rem;}
+      .cmd-box{padding:1.2rem;border-radius:18px;}
+      .cmd-box .sec-title{font-size:.95rem;}
+      .cmd-sub{font-size:.67rem;margin-bottom:.9rem;}
+      .field{margin-bottom:6px;}
+      .field input,.field select{font-size:.75rem;padding:.55rem .8rem;border-radius:10px;}
+      .field-row{grid-template-columns:1fr 1fr;gap:6px;}
+      .btn-send{font-size:.78rem;padding:.78rem;}
+      .cmd-note{font-size:.57rem;}
+
+      .urgence{margin:0 .95rem 1.4rem;padding:.95rem 1rem;border-radius:14px;}
+      .urg-left h4{font-size:.76rem;}
+      .urg-left p{font-size:.6rem;}
+      .btn-urg{font-size:.68rem;padding:.45rem .9rem;}
+
+      .footer{padding:1.6rem .95rem .8rem;}
+      .footer-top{grid-template-columns:1fr;gap:.9rem;}
+      .footer-logo{font-size:.84rem;}
+      .footer-brand p{font-size:.65rem;}
+      .footer-contact a{font-size:.7rem;}
+      .f-addr{font-size:.6rem;}
+      .cgv-btn{padding:.58rem .8rem;}
+      .cgv-btn-left{font-size:.68rem;}
+      .cgv-art-head{font-size:.65rem;}
+      .cgv-art-body{font-size:.62rem;}
+      .footer-copy{font-size:.55rem;}
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="nav">
+    <div class="logo">Froidepannage <span>"Glace"</span></div>
+    <div class="nav-pills">
+      <button class="nav-pill" onclick="document.querySelector('.bento').scrollIntoView({behavior:'smooth'})">Services</button>
+      <button class="nav-pill" onclick="document.querySelector('.clients').scrollIntoView({behavior:'smooth'})">Clients</button>
+    </div>
+    <button class="nav-cta" onclick="document.querySelector('.commande').scrollIntoView({behavior:'smooth'})">Commander →</button>
+  </nav>
+
+  <div class="hero">
+    <div>
+      <div class="hero-bubble">Nouveau — Livraison glaçons</div>
+      <h1>Froid, glace & confiance</h1>
+      <p class="hero-desc">Pros & particuliers — livraison rapide sur Marseille et alentours. Petite ou grande quantité, on s'adapte.</p>
+      <div class="hero-btns">
+        <button class="btn-main" onclick="document.querySelector('.commande').scrollIntoView({behavior:'smooth'})">Commander de la glace →</button>
+        <button class="btn-ghost" onclick="document.querySelector('.urgence').scrollIntoView({behavior:'smooth'})">Urgence froid</button>
+      </div>
+    </div>
+    <div>
+      <svg width="130" height="160" viewBox="0 0 120 155" xmlns="http://www.w3.org/2000/svg" style="animation:iceGlow 3s ease-in-out infinite;" aria-hidden="true">
+        <defs>
+          <linearGradient id="liqH" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#a8ddf5" stop-opacity=".9"/><stop offset="100%" stop-color="#1a7abf" stop-opacity=".75"/></linearGradient>
+          <linearGradient id="cupH" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f0faff"/><stop offset="100%" stop-color="#dff4fc"/></linearGradient>
+          <clipPath id="ccH"><path d="M26,32 Q26,22 60,22 Q94,22 94,32 L86,132 Q86,142 60,142 Q34,142 34,132 Z"/></clipPath>
+        </defs>
+        <g clip-path="url(#ccH)">
+          <rect x="26" y="22" width="68" height="120" fill="url(#liqH)" style="animation:liquidFill 1.8s .3s cubic-bezier(.4,0,.2,1) both;"/>
+          <rect x="26" y="60" width="68" height="8" fill="#c8eef9" opacity=".5" style="animation:waveTop 2.5s 2.2s ease-in-out infinite;"/>
+        </g>
+        <path d="M26,32 Q26,22 60,22 Q94,22 94,32 L86,132 Q86,142 60,142 Q34,142 34,132 Z" fill="url(#cupH)" stroke="#0d3d5e" stroke-width="3.5" fill-opacity=".45" stroke-linejoin="round"/>
+        <ellipse cx="60" cy="28" rx="34" ry="8" fill="#e8f7fd" stroke="#0d3d5e" stroke-width="3.5"/>
+        <rect x="36" y="141" width="48" height="8" rx="4" fill="#c2eaf8" stroke="#0d3d5e" stroke-width="3"/>
+        <rect x="34" y="72" width="24" height="24" rx="9" fill="#dff4fc" stroke="#0d3d5e" stroke-width="3" style="animation:dropIn .55s 1.9s cubic-bezier(.34,1.56,.64,1) both, bobR 3s 2.5s ease-in-out infinite;transform-origin:46px 84px;transform-box:fill-box;"/>
+        <ellipse cx="41" cy="78" rx="7" ry="4" fill="white" opacity=".55" style="animation:dropIn .55s 1.9s both;"/>
+        <rect x="64" y="80" width="20" height="20" rx="8" fill="#c2eaf8" stroke="#0d3d5e" stroke-width="3" style="animation:dropIn .55s 2.1s cubic-bezier(.34,1.56,.64,1) both, bob 3.5s 2.7s ease-in-out infinite;transform-origin:74px 90px;transform-box:fill-box;"/>
+        <ellipse cx="70" cy="85" rx="5" ry="3" fill="white" opacity=".5" style="animation:dropIn .55s 2.1s both;"/>
+        <circle cx="46" cy="108" r="3.5" fill="white" opacity=".5" style="animation:floatBubble 2.2s 2.6s ease-out infinite;"/>
+        <circle cx="68" cy="118" r="2.5" fill="white" opacity=".4" style="animation:floatBubble 2.8s 3.1s ease-out infinite;"/>
+        <circle cx="55" cy="128" r="2" fill="white" opacity=".35" style="animation:floatBubble 3.2s 2.9s ease-out infinite;"/>
+        <rect x="78" y="8" width="8" height="82" rx="4" fill="#d4a843" stroke="#0d3d5e" stroke-width="2.5" style="animation:straw 3s ease-in-out infinite;transform-origin:82px 50px;transform-box:fill-box;"/>
+        <rect x="78" y="14" width="8" height="7" fill="#f5c842" opacity=".55"/>
+        <rect x="78" y="30" width="8" height="7" fill="#f5c842" opacity=".55"/>
+        <rect x="78" y="46" width="8" height="7" fill="#f5c842" opacity=".55"/>
+        <rect x="78" y="62" width="8" height="7" fill="#f5c842" opacity=".55"/>
+        <g style="animation:lemonSpin 3s ease-in-out infinite;transform-origin:96px 20px;transform-box:fill-box;">
+          <circle cx="96" cy="20" r="16" fill="#ffe84d" stroke="#0d3d5e" stroke-width="3"/>
+          <circle cx="96" cy="20" r="10" fill="#ffd700" opacity=".4"/>
+          <line x1="96" y1="5" x2="96" y2="35" stroke="#0d3d5e" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="81" y1="20" x2="111" y2="20" stroke="#0d3d5e" stroke-width="1.5" stroke-linecap="round"/>
+        </g>
+        <text x="5" y="22" font-size="14" fill="#d4a843" style="animation:starPop 2s ease-in-out infinite;">✦</text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="pills-row">
+    <div class="pill"><span class="pill-dot pd-blue"></span>Glaçons dès 0,75 €/kg</div>
+    <div class="pill"><span class="pill-dot pd-gold"></span>Carton 12 kg · 6 sacs × 2 kg</div>
+    <div class="pill"><span class="pill-dot pd-blue"></span>Livraison rapide 13</div>
+    <div class="pill"><span class="pill-dot pd-gold"></span>Partenariat annuel</div>
+  </div>
+
+  <div class="promo-band">
+    <div class="pb-text">
+      <h3>🧊 Glaçons pros & particuliers — livraison Marseille & alentours</h3>
+      <p>Petite ou grande quantité · Cartons 12 kg (6 sacs × 2 kg) · Réponse sous 1h</p>
+    </div>
+    <button class="pb-badge" onclick="document.querySelector('.commande').scrollIntoView({behavior:'smooth'})">Je commande</button>
+  </div>
+
+  <div class="bento">
+    <div class="bento-card bc-ice">
+      <div class="bc-tag">⭐ Nouveau service</div>
+      <div class="bc-title">Glaçons & glace — livraison directe</div>
+      <div class="bc-text">Conditionnement en cartons de 12 kg (6 sacs × 2 kg). Détail ou volume, on livre partout dans le 13.</div>
+      <div class="ice-prices">
+        <div><div class="pi-val">0,95€<sub>/kg</sub></div><div class="pi-name">Glaçons</div><div class="pi-sub">Carton 12 kg = 11,40€</div></div>
+        <div><div class="pi-val">1,10€<sub>/kg</sub></div><div class="pi-name">Glace pilée</div><div class="pi-sub">Carton 12 kg = 13,20€</div></div>
+        <div><div class="pi-val">6,00€<sub>/kg</sub></div><div class="pi-name">Glace CO₂</div><div class="pi-sub">Sur devis volume</div></div>
+      </div>
+      <div class="carton-info">📦 1 carton = 6 sacs × 2 kg = 12 kg</div>
+      <div class="qualite-band">
+        <div class="qb-item">💧 Eau pure filtrée UV</div>
+        <span class="qb-sep">·</span>
+        <div class="qb-item">✅ Certifié IFS & HACCP</div>
+        <span class="qb-sep">·</span>
+        <div class="qb-item">🚫 Sans allergènes</div>
+      </div>
+      <div class="bc-orb"></div>
+    </div>
+    <div class="bento-card bc-dep">
+      <div class="bc-tag">🔧 Expert froid</div>
+      <div class="bc-title" style="color:#fff">Dépannage & installation</div>
+      <div class="bc-text">Frigos, clim, machines à glaçons. Intervention rapide.</div>
+      <div class="bc-orb"></div>
+    </div>
+    <div class="bento-card bc-part">
+      <div class="bc-tag">🤝 Partenariat</div>
+      <div class="bc-title">Contrat annuel</div>
+      <div class="bc-text">Approvisionnement régulier + maintenance. Tarifs préférentiels toute l'année.</div>
+    </div>
+  </div>
+
+  <div class="clients">
+    <div class="eyebrow">Qui travaille avec nous</div>
+    <div class="sec-title">Fait pour les pros</div>
+    <div class="clients-grid">
+      <div class="cc"><div class="cc-icon">🍸</div><div class="cc-name">Bars & boîtes</div><div class="cc-sub">Rush & urgences</div></div>
+      <div class="cc"><div class="cc-icon">🏖️</div><div class="cc-name">Bars de plage</div><div class="cc-sub">Saisonniers</div></div>
+      <div class="cc"><div class="cc-icon">🏨</div><div class="cc-name">Hôtels & restos</div><div class="cc-sub">Commandes régulières</div></div>
+      <div class="cc"><div class="cc-icon">🛒</div><div class="cc-name">Supérettes</div><div class="cc-sub">Tarif annuel 0,75€/kg</div></div>
+      <div class="cc"><div class="cc-icon">🎉</div><div class="cc-name">Événementiel</div><div class="cc-sub">Mariages, festivals</div></div>
+      <div class="cc"><div class="cc-icon">🏕️</div><div class="cc-name">Campings</div><div class="cc-sub">Partenariat saison</div></div>
+    </div>
+  </div>
+
+  <div class="partners">
+    <div class="eyebrow">Ils nous font confiance</div>
+    <div class="sec-title">Nos partenaires</div>
+    <div class="carousel-wrap">
+      <div class="carousel-track">
+        <div class="partner-item"><div class="partner-logo pl-metro">METRO</div><div class="partner-name">Metro</div></div>
+        <div class="partner-item"><div class="partner-logo pl-rossi">ROSSI</div><div class="partner-name">Rossi Boisson</div></div>
+        <div class="partner-item"><div class="partner-logo pl-lj">LJ</div><div class="partner-name">LJ Distribution</div></div>
+        <div class="partner-item"><div class="partner-logo pl-dav">DAV</div><div class="partner-name">DAV Équipement</div></div>
+        <div class="partner-item"><div class="partner-logo pl-vival">VIVAL</div><div class="partner-name">Vival</div></div>
+        <div class="partner-item"><div class="partner-logo pl-spar">SPAR</div><div class="partner-name">Spar</div></div>
+        <div class="partner-item"><div class="partner-logo pl-metro">METRO</div><div class="partner-name">Metro</div></div>
+        <div class="partner-item"><div class="partner-logo pl-rossi">ROSSI</div><div class="partner-name">Rossi Boisson</div></div>
+        <div class="partner-item"><div class="partner-logo pl-lj">LJ</div><div class="partner-name">LJ Distribution</div></div>
+        <div class="partner-item"><div class="partner-logo pl-dav">DAV</div><div class="partner-name">DAV Équipement</div></div>
+        <div class="partner-item"><div class="partner-logo pl-vival">VIVAL</div><div class="partner-name">Vival</div></div>
+        <div class="partner-item"><div class="partner-logo pl-spar">SPAR</div><div class="partner-name">Spar</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="histoire">
+    <div class="eyebrow">Qui sommes-nous</div>
+    <div class="sec-title">Notre histoire</div>
+    <p><strong>Spécialistes du froid depuis des années</strong>, nous avons bâti notre réputation sur la confiance de nos clients professionnels à Marseille et dans les Bouches-du-Rhône.<br><br>
+    Forts de cette expérience et de votre fidélité, notre activité évolue naturellement : nous sommes fiers de vous proposer désormais la vente et la livraison de glaçons — pour devenir votre <strong>partenaire 360°</strong>, toujours disponible, sur tous vos besoins.</p>
+    <div class="histoire-badge">🔵 Un seul interlocuteur · Froid, clim & glace</div>
+    <div class="histoire-sig">— L'équipe Froidepannagebar "Glace", Marseille 13</div>
+  </div>
+
+  <div class="commande">
+    <div class="cmd-box">
+      <div class="sec-title">Passer commande</div>
+      <div class="cmd-sub">Pros & particuliers — on vous rappelle dans l'heure.</div>
+      <div class="field field-row">
+        <input type="text" placeholder="Votre nom" id="f-nom">
+        <input type="text" placeholder="Établissement" id="f-etab">
+      </div>
+      <div class="field"><input type="tel" placeholder="Téléphone" id="f-tel"></div>
+      <div class="field">
+        <select id="f-produit">
+          <option value="" disabled selected>Que souhaitez-vous ?</option>
+          <option>Glaçons — 0,95 €/kg (carton 6×2kg = 12kg)</option>
+          <option>Glace pilée — 1,10 €/kg (carton 6×2kg = 12kg)</option>
+          <option>Glace carbonique — 6,00 €/kg</option>
+          <option>Tarif partenariat annuel — devis sur mesure</option>
+          <option>Dépannage froid / clim</option>
+          <option>Installation équipement</option>
+        </select>
+      </div>
+      <div class="field"><input type="text" placeholder="Quantité ou détails (optionnel)" id="f-details"></div>
+      <button class="btn-send" onclick="envoyerCommande()">Envoyer ma demande →</button>
+      <div class="cmd-note">Paiement à la livraison · CB, espèces ou virement · 04.84.89.68.02</div>
+      <div class="success" id="success-msg">✓ Demande envoyée ! On vous contacte très vite.</div>
+    </div>
+  </div>
+
+  <div class="urgence">
+    <div class="urg-left">
+      <h4>Urgence froid ou clim ?</h4>
+      <p>Panne de frigo, machine HS — on intervient vite.</p>
+    </div>
+    <a href="tel:0484896802" class="btn-urg">📞 Appeler maintenant</a>
+  </div>
+
+  <div class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">Froidepannagebar <span>"Glace"</span></div>
+        <p>Votre partenaire froid & glace à Marseille et dans les Bouches-du-Rhône.</p>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <a href="tel:0484896802">04.84.89.68.02</a>
+        <a href="/cdn-cgi/l/email-protection#b3d79dd7d6c3d2ddddd2d4d68280f3d4ded2dadf9dd0dcde"><span class="__cf_email__" data-cfemail="45216b212035242b2b2422207476052228242c296b262a28">[email&#160;protected]</span></a>
+        <a href="https://froidepannagebar.com" target="_blank">froidepannagebar.com</a>
+        <p class="f-addr">9 Imp. Tontini, 13012 Marseille</p>
+      </div>
+    </div>
+    <hr class="footer-divider">
+    <button class="cgv-btn" onclick="toggleCGV()">
+      <div class="cgv-btn-left">📄 Conditions Générales de Vente</div>
+      <span class="cgv-arrow" id="cgv-main-arrow">▼</span>
+    </button>
+    <div class="cgv-panel" id="cgv-panel">
+      <div class="cgv-art" onclick="toggleArt('a1')"><div class="cgv-art-head">Art. 1 — Objet & identification <span class="cgv-art-arrow" id="a1-arr">▼</span></div><div class="cgv-art-body" id="a1">Les présentes CGV régissent les ventes réalisées par Froidepannagebar, 9 Impasse Tontini, 13012 Marseille.</div></div>
+      <div class="cgv-art" onclick="toggleArt('a2')"><div class="cgv-art-head">Art. 2 — Produits & tarifs <span class="cgv-art-arrow" id="a2-arr">▼</span></div><div class="cgv-art-body" id="a2">Les prix affichés sont en euros. TVA 5,5% applicable sur glaçons et glace pilée. Tarifs préférentiels en contrat annuel.</div></div>
+      <div class="cgv-art" onclick="toggleArt('a3')"><div class="cgv-art-head">Art. 3 — Commandes <span class="cgv-art-arrow" id="a3-arr">▼</span></div><div class="cgv-art-body" id="a3">Commande par téléphone, email ou formulaire. Confirmation par retour d'appel. Droit de refus pour motif légitime.</div></div>
+      <div class="cgv-art" onclick="toggleArt('a4')"><div class="cgv-art-head">Art. 4 — Livraison <span class="cgv-art-arrow" id="a4-arr">▼</span></div><div class="cgv-art-body" id="a4">Livraison par Froidepannagebar ou sous-traitants dans les Bouches-du-Rhône. Délais communiqués à la confirmation.</div></div>
+      <div class="cgv-art" onclick="toggleArt('a5')"><div class="cgv-art-head">Art. 5 — Paiement <span class="cgv-art-arrow" id="a5-arr">▼</span></div><div class="cgv-art-body" id="a5">Paiement exigible à la livraison. Modes : espèces, virement, CB. Retard : pénalités au taux légal + 40€ forfaitaire.</div></div>
+      <div class="cgv-art" onclick="toggleArt('a6')"><div class="cgv-art-head">Art. 6 — Retours & réclamations <span class="cgv-art-arrow" id="a6-arr">▼</span></div><div class="cgv-art-body" id="a6">Produit périssable — aucun retour après livraison. Réclamation au moment de la livraison uniquement.</div></div>
+      <div class="cgv-art" onclick="toggleArt('a7')"><div class="cgv-art-head">Art. 7 — Responsabilité <span class="cgv-art-arrow" id="a7-arr">▼</span></div><div class="cgv-art-body" id="a7">Responsabilité cesse à la livraison. Conservation à -18°C recommandée, ne pas recongeler.</div></div>
+      <div class="cgv-art" onclick="toggleArt('a8')"><div class="cgv-art-head">Art. 8 — Droit applicable <span class="cgv-art-arrow" id="a8-arr">▼</span></div><div class="cgv-art-body" id="a8">Droit français. Tribunaux compétents de Marseille en cas de litige non résolu à l'amiable.</div></div>
+    </div>
+    <hr class="footer-divider">
+    <div class="footer-copy">© 2025 Froidepannagebar — Tous droits réservés · 9 Imp. Tontini, 13012 Marseille</div>
+  </div>
+
+</div>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+  function toggleCGV(){
+    const p=document.getElementById('cgv-panel'),a=document.getElementById('cgv-main-arrow'),o=p.classList.toggle('open');
+    a.classList.toggle('open',o);
+  }
+  function toggleArt(id){
+    const b=document.getElementById(id),a=document.getElementById(id+'-arr'),o=b.classList.toggle('open');
+    a.classList.toggle('open',o);
+  }
+  function envoyerCommande(){
+    const nom=document.getElementById('f-nom').value,etab=document.getElementById('f-etab').value,tel=document.getElementById('f-tel').value,produit=document.getElementById('f-produit').value,details=document.getElementById('f-details').value;
+    if(!nom||!tel||!produit){alert('Merci de renseigner votre nom, téléphone et le service souhaité.');return;}
+    const s=encodeURIComponent('Nouvelle demande — Froidepannagebar Glace');
+    const b=encodeURIComponent('Nouvelle demande :\n\nNom : '+nom+'\nÉtablissement : '+etab+'\nTéléphone : '+tel+'\nService 
